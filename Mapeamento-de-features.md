@@ -263,6 +263,5 @@ Esta parte lida com os endpoints disponíveis e como eles se comportam. Note que
 
 ### feature/jwt ✅
 
-### feature/Restringir-acesso-ao-histórico-com-token
-
+### feature/Restringir-acesso-ao-histórico-com-token ✅
 Garantir que cada usuário acesse apenas seu próprio context_token, impedindo o acesso a tokens de outros usuários.
